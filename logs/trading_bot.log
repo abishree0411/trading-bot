@@ -1,0 +1,15 @@
+2026-07-01 12:43:20 | INFO     | trading_bot | Connectivity check OK: Binance Futures Testnet reachable.
+2026-07-01 12:43:20 | INFO     | trading_bot | Placing order: symbol=BTCUSDT | side=BUY | type=MARKET | quantity=0.01
+2026-07-01 12:43:20 | INFO     | trading_bot | REQUEST -> futures_create_order(symbol=BTCUSDT, side=BUY, quantity=0.01, type=MARKET)
+2026-07-01 12:43:21 | INFO     | trading_bot | RESPONSE <- orderId=18179782356 status=NEW executedQty=0.0000
+2026-07-01 12:43:21 | INFO     | trading_bot | Order placed successfully: orderId=18179782356 status=NEW
+2026-07-01 12:43:23 | INFO     | trading_bot | Connectivity check OK: Binance Futures Testnet reachable.
+2026-07-01 12:43:23 | INFO     | trading_bot | Placing order: symbol=BTCUSDT | side=SELL | type=LIMIT | quantity=0.01 | price=65000
+2026-07-01 12:43:23 | INFO     | trading_bot | REQUEST -> futures_create_order(symbol=BTCUSDT, side=SELL, quantity=0.01, type=LIMIT, price=65000, timeInForce=GTC)
+2026-07-01 12:43:24 | INFO     | trading_bot | RESPONSE <- orderId=18179791908 status=NEW executedQty=0.0000
+2026-07-01 12:43:24 | INFO     | trading_bot | Order placed successfully: orderId=18179791908 status=NEW
+2026-07-01 12:43:50 | INFO     | trading_bot | Connectivity check OK: Binance Futures Testnet reachable.
+2026-07-01 12:43:50 | INFO     | trading_bot | Placing order: symbol=BTCUSDT | side=SELL | type=STOP_LIMIT | quantity=0.01 | price=56000 | stopPrice=56800
+2026-07-01 12:43:50 | INFO     | trading_bot | REQUEST -> futures_create_order(symbol=BTCUSDT, side=SELL, quantity=0.01, type=STOP, price=56000, stopPrice=56800, timeInForce=GTC)
+2026-07-01 12:43:50 | INFO     | trading_bot | RESPONSE <- orderId=None status=None executedQty=None
+2026-07-01 12:43:50 | INFO     | trading_bot | Order placed successfully: orderId=1000000121122647 status=NEW
